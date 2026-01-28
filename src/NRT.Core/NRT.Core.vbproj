@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>NRT.Core</RootNamespace>
+    <AssemblyName>NRT.Core</AssemblyName>
+    <OptionStrict>Off</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DevExpress.Xpo" Version="25.2.3" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.*" />
+  </ItemGroup>
+
+</Project>
